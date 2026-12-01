@@ -27,7 +27,7 @@ Brazil comes first (Portuguese, Brazilian reais, local tours), but languages, cu
 | **2. Discover by date** | "I don't know where to go yet": find destinations by date, weather and flight prices. More Brazilian destinations. |
 | **3. Bookings and app** | Hotels and flights, then booking inside the app, and native mobile apps. |
 
-The order and scope of each phase may change as we test with real travellers.
+The order and scope of each phase may change as we test with real travellers. Progress is tracked in [issue #1](https://github.com/lucasbromero/trip-planner-map/issues/1).
 
 ## Contributing
 
